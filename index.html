@@ -81,8 +81,8 @@ nav .links a:hover{color:var(--on-deep)}
     <div class="hmain">
     <h1><span>Lorenzo</span><span>Dardengo</span></h1>
     <div class="intro">
-        <p class="now">Manufacturing Engineer at ASML, Veldhoven.</p>
-        <p>Mechanical and materials engineer finishing a double MSc at Politecnico di Milano. Interested in semiconductors, big tech, AI and financial markets. Currently teaching myself electronics.</p>
+        <p class="now">Manufacturing Engineer at ASML.</p>
+        <p>Mechanical and Materials Engineer finishing a double MSc at Politecnico di Milano. Interested in semiconductors, tech, AI and financial markets. Currently teaching myself Electronics.</p>
         <p class="status">Based in Eindhoven, the Netherlands. Previously lived in Milan, Trondheim and Delft.</p>
       <div class="acts">
         <a class="btn main" href="#projects">See projects</a>
@@ -270,7 +270,7 @@ const P=[
   sum:"Reverse engineering a ship propeller into a clean NURBS model: 3D scan, mesh repair, hub and blade modelling in Rhino, then a deviation check against the scan.",
   did:["Modelled the blades in Rhino with direct commands, without Grasshopper: vertical sections with NetworkSrf, then Sweep2 with the leading and trailing edges as rails, checking continuity with zebra analysis.",
        "Aligned the blades to the hub, joined them with BlendSrf and FilletEdge, and used MatchSrf for continuity across the blend.",
-       "The team covered the scan and mesh repair, the hub with its M8 thread and 16 transmission teeth, and the CloudCompare validation."],
+       "The project covered the scan and mesh repair, the hub with its M8 thread and 16 transmission teeth, and the CloudCompare validation."],
   res:"ICP alignment of the final CAD to the raw scan gave an RMS deviation of about 0.41 mm over 49,966 points.",
   tools:["Rhino","NURBS surfacing","3D scanning","CloudCompare"],
   imgs:[["prop-photo-top","The original propeller."],
@@ -306,7 +306,7 @@ ${p.imgs.length>1?`<div class="thumbs" role="group" aria-label="Images for ${esc
 <div class="side"><ul class="did">${p.did.map(d=>`<li>${esc(d)}</li>`).join("")}</ul>${p.res?`<p class="res"><b>Outcome</b>${esc(p.res)}</p>`:""}
 <ul class="tags">${p.tools.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div></div></article>`).join("")+
 `<article class="proj soon" id="electronics"><div class="ph"><span>Electronics and hardware</span><small>Projects in progress</small></div>
-<div class="ptext"><div class="head"><p class="ctx">Next</p><h3>Electronics and hardware</h3></div><p class="sum">Embedded electronics and hardware projects will appear here.</p></div></article>`;
+<div class="ptext"><div class="head"><p class="ctx">Next</p><h3>Electronics and hardware</h3></div><p class="sum">WORK IN PROGRESS...</p></div></article>`;
 document.getElementById("plist").addEventListener("click",e=>{
   const b=e.target.closest(".thumbs button");if(!b)return;
   const a=b.closest("article"),p=P.find(x=>x.id===a.id),m=p.imgs[+b.dataset.k],im=a.querySelector(".stage img");
